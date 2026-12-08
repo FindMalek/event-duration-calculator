@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils"
 
 import { Analytics } from "@/components/layout/analytics"
 import { Footer } from "@/components/layout/footer"
+import { Glitchtip } from "@/components/layout/glitchtip"
 import { Header } from "@/components/layout/header"
 import { LayoutWrapper } from "@/components/layout/layout-wrapper"
 import { TailwindIndicator } from "@/components/layout/tailwind-indicator"
@@ -83,6 +84,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
           {children}
           <Footer />
           <Analytics />
+          <Glitchtip />
           <Toaster />
           <TailwindIndicator />
         </LayoutWrapper>
